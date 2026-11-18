@@ -1,0 +1,68 @@
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- firmware / build outputs ---
+build/
+dist/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.axf
+*.lst
+*.uvguix.*
+*.scvd
+*.htm
+*.dep
+
+# --- CAD / Office temp & backup ---
+~$*
+*.bak
+*.tmp
+*.lck
+*.sldprt.bak
+*.sldasm.bak
+
+# --- archives / installers (do not commit built packages) ---
+*.zip
+*.7z
+*.rar
+*.exe
+*.msi
+*.iso
+*.dmg
+*.pkg
+*.apk
+
+# --- datasets / training outputs ---
+datasets/raw/
+runs/
+wandb/
+outputs/
+checkpoints/
+
+# --- secrets ---
+.env
+.env.*
+*.pem
+*.key
+secrets/
