@@ -64,6 +64,7 @@ REQUIRED = [
     "docs/04_赛程与分工/官方赛程.md",
     "docs/04_赛程与分工/团队分工.md",
     "docs/05_开源与提交.md",
+    "docs/06_新手指南.md",
     "01_机械/README.md",
     "01_机械/00_总体与接口/README.md",
     "01_机械/01_兑矿车/README.md",
