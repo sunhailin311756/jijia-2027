@@ -1,0 +1,48 @@
+name: Bug / 问题
+description: 记录一个可复现的故障、坏链、构建失败或行为异常
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 实际现象，不要只写“坏了”。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 环境 / 版本
+      placeholder: "Windows 11 / Python 3.12 / 固件 commit / SolidWorks 2021"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据
+      description: 日志、截图、视频、坏链位置。
+  - type: dropdown
+    id: severity
+    attributes:
+      label: 严重程度
+      options:
+        - P0 阻断（比赛 / 提交 / 安全）
+        - P1 高（影响考核项）
+        - P2 中（影响效率）
+        - P3 低（体验 / 文档）
+    validations:
+      required: true

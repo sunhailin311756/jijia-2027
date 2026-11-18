@@ -1,0 +1,64 @@
+name: 任务 / Task
+description: 一个可验收的任务（考核项或模块）
+title: "[任务] "
+labels: ["task"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        一个 Issue 只做一件事。写清交付物、验收标准、截止日期和证据路径。
+  - type: dropdown
+    id: direction
+    attributes:
+      label: 方向
+      options:
+        - 机械
+        - 电控
+        - 视觉
+        - 整机与测试
+        - 赛事管理
+    validations:
+      required: true
+  - type: input
+    id: assessment
+    attributes:
+      label: 对应考核项 / 模块
+      placeholder: "如：机械·底盘 40 / 电控·任务 3 云台角度 / 视觉·任务 4 仿真"
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: 负责人
+    validations:
+      required: true
+  - type: input
+    id: due
+    attributes:
+      label: 截止日期
+      placeholder: "YYYY-MM-DD"
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: 交付物
+      description: 文件 / 目录 / 证据路径
+      placeholder: "例如：01_机械/01_兑矿车/01_底盘/ + 爬坡视频 + FEA 报告"
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收标准
+      description: 怎样算完成？尽量可量化。
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 开工前
+      options:
+        - label: 已读对应官方条款
+        - label: 已确认接口 / 依赖
+        - label: 已在本 Issue 写清证据路径

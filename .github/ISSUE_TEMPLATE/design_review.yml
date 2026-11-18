@@ -1,0 +1,64 @@
+name: 设计评审 / Design Review
+description: 申请一次机械 / 电控 / 视觉 / 接口设计评审
+title: "[评审] "
+labels: ["design-review"]
+body:
+  - type: dropdown
+    id: direction
+    attributes:
+      label: 方向
+      options:
+        - 机械
+        - 电控硬件
+        - 电控固件
+        - 视觉
+        - 整机 / 接口
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: 模块 / 版本
+      placeholder: "如：兑矿车底盘 v1.2 / 发射架 v0.9"
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: 评审文件
+      description: 装配体 / 图纸 / 原理图 / 代码 / 报告路径
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: 本次改动 / 需要重点看什么
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 评审清单
+      options:
+        - label: 包络 / 尺寸 / 重量符合官方约束
+        - label: 无干涉，运动副 / 行程正确
+        - label: 图纸 / BOM / 结构说明齐全
+        - label: 与电控 / 视觉 / 软件接口已对齐
+        - label: 安全（急停 / 失控 / 堵转 / 限位）已考虑
+        - label: 有仿真 / 测试证据
+  - type: dropdown
+    id: decision
+    attributes:
+      label: 评审结论
+      options:
+        - 待评审
+        - 通过
+        - 有条件通过
+        - 不通过
+    validations:
+      required: true
+  - type: textarea
+    id: actions
+    attributes:
+      label: 整改项 / 后续行动
+      description: 谁、何时、做什么、怎么验证。
