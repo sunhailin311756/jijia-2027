@@ -18,6 +18,7 @@ This is the 2027 机甲杯 / ROBOMINI robot competition repository. When working
 - CAD / video / model weights must use Git LFS (`.gitattributes` is already configured).
 - Before finishing any edit, run `python tools/check_repo.py` and fix broken links or missing files.
 - If you add a file, put it in the right stage/direction directory; do not dump files at the repo root.
+- **设计 / 选型文档一律进仓库**：选型、校核、方案类文档写进本仓库对应方向目录（如 `01_机械/...`），不要留在仓库外的 `正式比赛/` 工作区。
 
 ## Useful commands
 
