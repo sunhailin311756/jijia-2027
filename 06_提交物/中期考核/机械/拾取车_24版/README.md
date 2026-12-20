@@ -3,6 +3,7 @@
 > 来源：`拾取车_中期考核_24版.zip`（2026-12-20 21:33，工作区外）。
 > 原始 zip 已归档到 `F:\学校\活动\机甲杯\机械_原始压缩包_20261220\拾取车_中期考核_24版.zip`。
 > SHA256：`6fbe7ffa67bde3133c89e477c87394417a6cd45fe29505953a08650afd45ceb3`
+> GitHub Release 直接下载：[`pickup_midterm_24.zip`](https://github.com/sunhailin311756/jijia-2027/releases/download/midterm-mech-24/pickup_midterm_24.zip)
 
 ## 1. 内容
 

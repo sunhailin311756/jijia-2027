@@ -61,6 +61,7 @@
 - 结构说明：[`拾取车机械结构说明.pdf`](拾取车机械结构说明.pdf)（2 页；含进度、官方约束、底盘 / 双机械臂 / 存储、遗留问题）
 - BOM：[`拾取车_中期考核_BOM_v1.1.xlsx`](拾取车_中期考核_BOM_v1.1.xlsx)（52 项；数据源为机械组提交的 24 版拾取车模型）
 - 机械组实际提交的模型文件：[`拾取车_24版/`](拾取车_24版/README.md)（81 个 CAD 文件，约 11.5 MB；逐文件 SHA256 与原始 zip 一致）
+- GitHub Release 附件（可直接下载 zip）：[`pickup_midterm_24.zip`](https://github.com/sunhailin311756/jijia-2027/releases/download/midterm-mech-24/pickup_midterm_24.zip) · [Release 页面](https://github.com/sunhailin311756/jijia-2027/releases/tag/midterm-mech-24)
 
 2026-12-20 收到 `拾取车_中期考核_24版.zip`，已解压归档到 [`拾取车_24版/`](拾取车_24版/README.md)。
 
