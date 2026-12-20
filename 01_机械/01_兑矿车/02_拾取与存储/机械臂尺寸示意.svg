@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="420" viewBox="100 200 620 420" font-family="Microsoft YaHei, 微软雅黑, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 z" fill="#4a5568"/>
+    </marker>
+    <marker id="arw2" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto-start-reverse">
+      <path d="M0,0 L7,3 L0,6 z" fill="#4a5568"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="620" fill="#ffffff"/>
+
+  <!-- ground -->
+  <line x1="120" y1="520" x2="790" y2="520" stroke="#a0aec0" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="130" y="545" font-size="14" fill="#718096">地面</text>
+
+  <!-- base -->
+  <rect x="345" y="470" width="70" height="50" rx="4" fill="#e2e8f0" stroke="#4a5568" stroke-width="2"/>
+  <rect x="322" y="456" width="116" height="14" rx="3" fill="#cbd5e0" stroke="#4a5568" stroke-width="2"/>
+  <text x="380" y="566" text-anchor="middle" font-size="16" fill="#2d3748">底座 GA36T-555 1:139</text>
+
+  <!-- mast -->
+  <line x1="380" y1="456" x2="380" y2="340" stroke="#4a5568" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- upper arm L1 -->
+  <line x1="380" y1="340" x2="380" y2="268" stroke="#2b6cb0" stroke-width="20" stroke-linecap="round"/>
+
+  <!-- forearm L2 -->
+  <line x1="380" y1="268" x2="548" y2="268" stroke="#2b6cb0" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- gripper -->
+  <rect x="546" y="250" width="20" height="36" rx="4" fill="#2b6cb0"/>
+  <line x1="566" y1="258" x2="598" y2="258" stroke="#2b6cb0" stroke-width="7" stroke-linecap="round"/>
+  <line x1="598" y1="258" x2="598" y2="240" stroke="#2b6cb0" stroke-width="7" stroke-linecap="round"/>
+  <line x1="566" y1="278" x2="598" y2="278" stroke="#2b6cb0" stroke-width="7" stroke-linecap="round"/>
+  <line x1="598" y1="278" x2="598" y2="296" stroke="#2b6cb0" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- joints -->
+  <circle cx="380" cy="340" r="16" fill="#ffffff" stroke="#2b6cb0" stroke-width="4"/>
+  <circle cx="380" cy="268" r="14" fill="#ffffff" stroke="#2b6cb0" stroke-width="4"/>
+
+  <!-- servo boxes -->
+  <rect x="404" y="326" width="50" height="24" rx="4" fill="#fefcbf" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="429" y="343" text-anchor="middle" font-size="11" fill="#744210">舵机</text>
+  <rect x="404" y="252" width="50" height="24" rx="4" fill="#fefcbf" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="429" y="269" text-anchor="middle" font-size="11" fill="#744210">舵机</text>
+
+  <!-- dimension L1 -->
+  <line x1="300" y1="268" x2="300" y2="340" stroke="#4a5568" stroke-width="1.5" marker-start="url(#arw2)" marker-end="url(#arw)"/>
+  <line x1="296" y1="268" x2="364" y2="268" stroke="#cbd5e0" stroke-width="1"/>
+  <line x1="296" y1="340" x2="364" y2="340" stroke="#cbd5e0" stroke-width="1"/>
+  <text x="288" y="310" text-anchor="end" font-size="17" fill="#2d3748" font-weight="bold">L1 = 60</text>
+
+  <!-- dimension L2 -->
+  <line x1="380" y1="306" x2="548" y2="306" stroke="#4a5568" stroke-width="1.5" marker-start="url(#arw2)" marker-end="url(#arw)"/>
+  <line x1="380" y1="272" x2="380" y2="310" stroke="#cbd5e0" stroke-width="1"/>
+  <line x1="548" y1="272" x2="548" y2="310" stroke="#cbd5e0" stroke-width="1"/>
+  <text x="464" y="300" text-anchor="middle" font-size="17" fill="#2d3748" font-weight="bold">L2 = 140</text>
+
+  <!-- dimension 50 -->
+  <line x1="548" y1="306" x2="606" y2="306" stroke="#4a5568" stroke-width="1.5" marker-start="url(#arw2)" marker-end="url(#arw)"/>
+  <line x1="606" y1="272" x2="606" y2="310" stroke="#cbd5e0" stroke-width="1"/>
+  <text x="577" y="328" text-anchor="middle" font-size="16" fill="#2d3748" font-weight="bold">50</text>
+
+  <!-- dimension height 150 -->
+  <line x1="220" y1="340" x2="220" y2="520" stroke="#4a5568" stroke-width="1.5" marker-start="url(#arw2)" marker-end="url(#arw)"/>
+  <line x1="216" y1="340" x2="364" y2="340" stroke="#cbd5e0" stroke-width="1"/>
+  <line x1="216" y1="520" x2="322" y2="520" stroke="#cbd5e0" stroke-width="1"/>
+  <text x="208" y="430" text-anchor="middle" font-size="17" fill="#2d3748" font-weight="bold" transform="rotate(-90 208 430)">肩轴高 150</text>
+
+  <!-- labels -->
+  <text x="398" y="222" font-size="15" fill="#2d3748">肘 DS3240（40 kg）</text>
+  <text x="466" y="386" font-size="15" fill="#2d3748">肩 DS5160（60 kg）</text>
+  <text x="612" y="214" font-size="15" fill="#2d3748">爪 DS3218</text>
+
+  <!-- note -->
+  <text x="120" y="600" font-size="13" fill="#718096">单位：mm　｜　肩角 −30°~+110°　肘角 0°~+135°　回转 ±150°</text>
+</svg>
