@@ -1,9 +1,9 @@
 # 拾取车 24 版提交模型（机械组实际提交）
 
-> 来源：`拾取车_中期考核_24版.zip`（2026-12-20 21:33，工作区外）。
-> 原始 zip 已归档到 `F:\学校\活动\机甲杯\机械_原始压缩包_20261220\拾取车_中期考核_24版.zip`。
-> SHA256：`6fbe7ffa67bde3133c89e477c87394417a6cd45fe29505953a08650afd45ceb3`
-> GitHub Release 直接下载：[`pickup_midterm_24.zip`](https://github.com/sunhailin311756/jijia-2027/releases/download/midterm-mech-24/pickup_midterm_24.zip)
+> 来源：最终机械总包 `机械_中期考核.zip`（2026-12-20 22:29）内的 `拾取车_中期考核_24版.zip`。
+> 最终总包 SHA256：`a23a7381fc812a075fb214a22d66d24122b8b29d98477b0130f0901c53b7594f`
+> 内层 24 版模型 SHA256：`b45ec832d3c8aaf7d9d7da5455c35c1ebbf5613b6dd0de1a79bfe1beee3e61f2`（11,544,783 bytes）
+> GitHub Release 直接下载：[`pickup_midterm_24_final.zip`](https://github.com/sunhailin311756/jijia-2027/releases/download/midterm-20261220/pickup_midterm_24_final.zip) · [最终总包](https://github.com/sunhailin311756/jijia-2027/releases/tag/midterm-20261220)
 
 ## 1. 内容
 
@@ -17,8 +17,8 @@
 
 ## 2. 使用说明
 
-- 这就是**机械组实际提交的模型文件**，以本目录与原始 zip 为准；逐文件 SHA256 已校验，与 zip 完全一致（0 缺失、0 不一致）。
-- 不覆盖 `01_机械/01_兑矿车/` 的工作区源文件；源文件可以在提交版基础上继续改。
+- 这就是**机械组实际提交的最终模型文件**，以本目录与最终总包为准；逐文件 SHA256 已校验，与最终总包内的 24 版 zip 完全一致（0 缺失、0 不一致）。早期 `6fbe...` 单包不再作为最终版本。
+- 不覆盖 `01_机械/01_兑矿车/` 的工作区源文件；源文件与最终包可能有差异，提交以本目录 / 最终总包为准。
 - 只包含拾取车，**不含固定发射架**（选交；缺它影响机械 A，不影响机械 B）。
-- 仍缺：`README_提交说明.md`、工程图（SLDDRW / PDF）、官网提交回执、最终提交 zip。
+- 仍缺：官网提交回执、工程图（如官网要求）；`README_提交说明.md` 是队内整理建议，不是官方硬性要求。
 - 官方要求见 [`../README.md`](../README.md)、[`../../../../docs/03_中期考核/机械.md`](../../../../docs/03_中期考核/机械.md)。
