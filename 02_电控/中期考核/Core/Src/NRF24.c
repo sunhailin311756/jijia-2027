@@ -173,7 +173,7 @@ void nrf24_Init (void)
 	myspi_Init();
 	nrf24_w_ce(0);//CE置0,退出收发模式
 	
-	nrf24_write_reg(CONFIG,0x07);//配置:中断失能 + CRC(16位)使能 + PWR_UP=0 + PRIM_RX=0
+	nrf24_write_reg(CONFIG,0x0F);//配置:中断失能 + CRC(16位)使能 + PWR_UP=0 + PRIM_RX=0
 	nrf24_write_reg(EM_AA,0x3F);//使能自动应答:默认值,使能自动应答
 	nrf24_write_reg(EN_RXADD,0x01);//使能接收通道:00000001,只开启接收通道0
 	nrf24_write_reg(SETUP_AW,0x03);//设置地址宽度:5字节

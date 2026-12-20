@@ -1,0 +1,70 @@
+﻿中期考核工程说明
+====================
+
+一、工程概述
+主控：STM32F407VGTx（Cortex-M4F，LQFP100），CubeMX 生成 HAL 工程，Keil MDK 编译。
+功能：通过 nRF24L01+ 无线模块或 USART2 串口接收控制指令，驱动 1 路有刷直流电机
+（调速 + 正反转）和 1 路舵机（0~180°）。
+
+二、时钟与定时器
+- HSE 为 8 MHz 外部晶振，PLL 配置 SYSCLK = 168 MHz；APB1 = 42 MHz（定时器时钟 84 MHz），APB2 = 84 MHz。
+- TIM3_CH1（电机 PWM）：PSC = 167，ARR = 999 → 500 Hz，占空比 = CCR / 1000。
+- TIM4_CH1（舵机 PWM）：PSC = 83，ARR = 19999 → 50 Hz（计数 1 µs）。
+  舵机脉宽 0.5 ms（0°）~ 2.5 ms（180°）；代码 CCR = 100 × (angle + 45) / 9，0°→500，180°→2500。
+
+三、引脚配置
+功能          引脚      配置                        说明
+电机 IN1      PA15      GPIO 推挽输出               direct=0 时为高
+电机 IN2      PB3       GPIO 推挽输出               direct=1 时为高
+电机 PWM      PB4       TIM3_CH1，复用推挽          接电机驱动模块 PWM 输入
+舵机信号      PD12      TIM4_CH1，复用推挽          接舵机信号线
+nRF24 SCK     PC6       GPIO 推挽输出（软件 SPI）   模式 0，空闲为低
+nRF24 CSN     PC7       GPIO 推挽输出               片选，低有效
+nRF24 MOSI    PE9       GPIO 推挽输出
+nRF24 MISO    PE11      GPIO 上拉输入
+nRF24 CE      PD13      GPIO 推挽输出               CE=1 进入收发状态
+nRF24 IRQ     未连接    —                           状态通过 SPI 读 STATUS
+USART2 TX     PD5       AF7 复用推挽                115200 8N1
+USART2 RX     PD6       AF7 复用推挽                DMA1 Stream5 / Channel4，循环模式
+SWD           PA13/PA14 默认调试口                  工程用 PA15/PB3 作 GPIO，JTAG 关闭，仅用 SWD
+晶振          PH0/PH1   HSE 8 MHz
+
+注：PA15、PB3 复位后默认为 JTAG 引脚，MX_GPIO_Init 中已改为普通输出。
+
+四、外接模块说明
+1. 直流电机驱动模块（TB6612FNG、L298N 等带 IN1/IN2/PWM 接口的 H 桥模块）
+   - IN1→PA15，IN2→PB3，PWM→PB4；逻辑电平需与 3.3 V 兼容。
+   - 电机电源单独供电，与 MCU 共地。direct=1 时 IN1=0、IN2=1；direct=0 时相反。
+   - speed 范围 0~1000（占空比 0~100%），主程序限幅到 600（最大 60%）。
+2. 舵机（SG90、MG996R 等标准 50 Hz 舵机）
+   - 信号线→PD12，5 V 供电，与 MCU 共地；angle 范围 0~180，超过 180 会被限幅。
+3. nRF24L01+ 2.4 GHz 无线模块
+   - 3.3 V 供电（模块 VCC 不要直接接 5 V，带稳压/电平转换底板的模块除外），建议 VCC-GND 间并 10 µF 电容。
+   - 软件 SPI：SCK=PC6，CSN=PC7，MOSI=PE9，MISO=PE11，CE=PD13；IRQ 不用。
+   - 驱动配置：信道 0（2400 MHz）、2 Mbps、0 dBm、5 字节地址 0xFF×5、固定 32 字节负载、
+     通道 0 自动应答、自动重传 3 次/250 µs、16 位 CRC。
+   - 遥控端必须使用相同的信道、速率、地址和包长，否则无法通信；实际使用时建议改用信道 40/76 等并更换地址。
+4. USB-TTL 串口模块（可选）
+   - 模块 TX→PD6（USART2_RX），RX→PD5（USART2_TX），GND 共地；115200 8N1 无流控。
+5. 下载调试：ST-Link 通过 SWD（PA13/PA14）连接；BOOT0=0 从 Flash 启动。
+
+五、控制协议
+1. 串口（USART2，115200 8N1）
+   每帧 4 字节，DMA 循环接收，收满 4 字节触发回调并原样回传 4 字节：
+   Byte0     direct（0/1，电机方向）
+   Byte1~2   speed（高字节在前，0~600）
+   Byte3     angle（0~180，舵机角度）
+2. nRF24L01+（32 字节定长包）
+   仅处理 Byte0 == 4 的包：
+   Byte1     direct
+   Byte2~3   speed（大端）
+   Byte4     angle
+   其余字节忽略。处理后将 Byte0~Byte4 原样装入 32 字节发送缓冲区回传（其余为 0）。
+   接收地址和发送地址均为 0xFF 0xFF 0xFF 0xFF 0xFF。
+
+六、注意事项
+- 串口和无线两路控制会修改同一组 direct/speed/angle 变量，建议只使用其中一路。
+- 当前没有“失联停车/超时保护”，遥控中断后电机会保持上一次的速度，使用时注意安全，建议增加超时停车逻辑。
+- 工程已精简：只保留 STM32F407 所需的 CMSIS 头文件和完整 HAL 驱动；编译产物（.o/.axf/.hex 等）
+  未包含，需要用 Keil 重新编译生成。
+- 编译环境：Keil MDK 5（ARMCC 5.06）、STM32F4xx_DFP 3.1.1；工程文件 MDK-ARM\Project.uvprojx。
