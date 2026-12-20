@@ -140,6 +140,11 @@ FORBIDDEN_EXT = {
     ".zip", ".7z", ".rar", ".pyc", ".pyo",
     ".o", ".obj", ".elf", ".hex", ".bin", ".map",
 }
+# 最终提交 zip 保留在本地供队长取用，但被 .gitignore 忽略、不提交 Git。
+# 仅允许这个目录下的 zip 通过本地 check_repo；其他位置仍按禁止文件处理。
+ALLOWED_SUBMISSION_ZIP_DIRS = {
+    "06_提交物/中期考核/中期考核总包",
+}
 FORBIDDEN_DIRS = {
     "__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache",
     ".venv", "venv", "node_modules", "dist", "build",
@@ -189,6 +194,12 @@ def check_files(errors, warnings):
     for path in walk_files():
         r = rel(path)
         if path.suffix.lower() in FORBIDDEN_EXT:
+            allowed_submission_zip = (
+                path.suffix.lower() == ".zip"
+                and any(r.startswith(d + "/") for d in ALLOWED_SUBMISSION_ZIP_DIRS)
+            )
+            if allowed_submission_zip:
+                continue
             errors.append(f"禁止提交的文件类型: {r}")
         try:
             size_mb = path.stat().st_size / (1024 * 1024)
