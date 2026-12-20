@@ -1,0 +1,14 @@
+# Keil MDK build outputs
+MDK-ARM/Project/
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.lst
+
+# IAR build outputs
+EWARM/Project/
+EWARM/Debug/
+EWARM/Release/
+EWARM/settings/
+
+# misc
+*.bak
+*~
