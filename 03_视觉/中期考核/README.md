@@ -1,7 +1,7 @@
 # 视觉 / 算法 · 中期考核材料
 
 > 来源：队友 2026-12-20 提供的 `任务1-4（算法）.zip` + `vision_cpp_merged.zip`。
-> 原始 zip 仍留在 `03_视觉/`（`.gitignore` 忽略 `*.zip`，不进 Git）。
+> 原始 zip 已移到仓库外 `F:\学校\活动\机甲杯\视觉_原始压缩包_20261220`（`.gitignore` 忽略 `*.zip`，不进 Git）。
 > 已整理进仓库；排除了重复的嵌套 zip、`desktop.ini`、`vision_cpp/.git`、`vision_cpp/log/` 和 `.bak` 备份。
 
 ## 1. 材料清单
@@ -13,6 +13,7 @@
 | 任务 3 · 位姿解算 | 技术文档、`record_task3_demo.py`、2 张结果图 | [`任务3/`](任务3/) |
 | 任务 4 · 仿真打靶 | 技术文档、`aimbot_node.cpp`、mp4 + webm 录屏、结果图 | [`任务4/`](任务4/) |
 | 代码工程 | C++17 / ROS 2 Jazzy / OpenCV 4.6，题 3 + 题 4 | [`vision_cpp/`](vision_cpp/README.md) |
+| 仿真环境 | `tianze-dev/robomini_sim`，commit `7cb6561` | [`仿真环境.md`](仿真环境.md) |
 
 ## 2. 代码工程
 
@@ -35,7 +36,7 @@
 - 提交包 zip（从本目录整理，不要把原始大 zip 重复塞进 Git）
 - 官网提交回执
 - 确认任务 1 / 2 的代码是否是 docx 中的片段；如果是，最好抽出可运行源码
-- 确认题 4 的官方仿真环境版本 / 运行日志 / 命中结果是否齐全
+- 仿真环境已记录：[`仿真环境.md`](仿真环境.md)（`robomini_sim` @ `7cb6561`）；仍需补本队实际运行日志 / 命中结果
 - 确认 `vision_cpp` 能在干净环境按 README 构建（ROS 2 Jazzy + OpenCV 4.6）
 
 ## 4. 对应官方考核

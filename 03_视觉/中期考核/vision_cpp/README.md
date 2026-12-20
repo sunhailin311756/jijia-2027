@@ -29,10 +29,22 @@ vision_cpp/
 
 > 本工作区路径含空格，build/install 必须放到无空格路径。
 
+### 1. 先构建仿真环境
+
+仿真环境：[`tianze-dev/robomini_sim`](https://github.com/tianze-dev/robomini_sim)（记录版本 `7cb6561`，说明见 [`../仿真环境.md`](../仿真环境.md)）。
+
+```bash
+git clone https://github.com/tianze-dev/robomini_sim.git
+cd robomini_sim
+scripts/build.sh
+```
+
+### 2. 再构建本包
+
 ```bash
 source /opt/ros/jazzy/setup.bash
-source ~/mecha2027_build/ros2_install/setup.bash     # 先构建 robomini_sim
-cd 08_机甲杯_算法组/vision_cpp
+source <robomini_sim>/ros2_ws/install/setup.bash
+cd 03_视觉/中期考核/vision_cpp
 colcon build --base-paths . \
   --build-base ~/mecha2027_build/vision_build \
   --install-base ~/mecha2027_build/vision_install \
@@ -43,14 +55,15 @@ colcon build --base-paths . \
 
 ```bash
 source /opt/ros/jazzy/setup.bash
-source ~/mecha2027_build/ros2_install/setup.bash
+source <robomini_sim>/ros2_ws/install/setup.bash
 source ~/mecha2027_build/vision_install/setup.bash
 
-# 题 3：离线位姿解算
+# 题 3：离线位姿解算（out/frames/live_00.png 需自备）
 ~/mecha2027_build/vision_install/mecha2027_vision/lib/mecha2027_vision/detect_pose \
     out/frames/live_00.png --out out/annotated.png
 
 # 题 4：仿真自瞄（先起仿真）
+ros2 launch robomini_sim sim.launch.py gui:=true
 ros2 run mecha2027_vision aimbot_node --ros-args -p verbose:=true
 ```
 

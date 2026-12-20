@@ -33,7 +33,7 @@ flowchart LR
 - 语言 / 框架：Python + OpenCV；深度学习框架按算力平台选（PyTorch / ONNX / TensorRT / RKNN 等）。
 - 相机：按实际型号装 SDK；记录分辨率、帧率、曝光、延迟。
 - 数据：真实 + 合成；原始数据不入 Git，放外部存储 / LFS；仓库只放标注规范、脚本、模型卡、指标。
-- 仿真：以组委会提供的环境版本为准；记录启动命令、接口、阶段定义。
+- 仿真：以组委会提供的环境版本为准；本次使用 [`tianze-dev/robomini_sim`](https://github.com/tianze-dev/robomini_sim)（commit `7cb6561`），说明见 [`中期考核/仿真环境.md`](中期考核/仿真环境.md)。
 
 ## 4. 指标（内部目标，非官方）
 
