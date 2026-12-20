@@ -60,12 +60,13 @@
 
 - 结构说明：[`拾取车机械结构说明.pdf`](拾取车机械结构说明.pdf)（2 页；含进度、官方约束、底盘 / 双机械臂 / 存储、遗留问题）
 - BOM：[`拾取车_中期考核_BOM_v1.1.xlsx`](拾取车_中期考核_BOM_v1.1.xlsx)（52 项；数据源为机械组提交的 24 版拾取车模型）
-- 机械组实际提交的模型文件：[`拾取车_24版/`](拾取车_24版/README.md)（81 个 CAD 文件，约 11.5 MB；逐文件 SHA256 与原始 zip 一致）
-- GitHub Release 附件（可直接下载 zip）：[`pickup_midterm_24.zip`](https://github.com/sunhailin311756/jijia-2027/releases/download/midterm-mech-24/pickup_midterm_24.zip) · [Release 页面](https://github.com/sunhailin311756/jijia-2027/releases/tag/midterm-mech-24)
+- 机械组实际提交的模型文件：[`拾取车_24版/`](拾取车_24版/README.md)（81 个 CAD 文件，约 11.5 MB；已与最终总包内 24 版 zip 逐文件一致）
+- 最终总包（可直接下载）：[`mechanical_midterm_20261220.zip`](https://github.com/sunhailin311756/jijia-2027/releases/download/midterm-20261220/mechanical_midterm_20261220.zip)（11,795,790 bytes，SHA256 `a23a7381fc812a075fb214a22d66d24122b8b29d98477b0130f0901c53b7594f`）
+- GitHub Release 页面：[midterm-20261220](https://github.com/sunhailin311756/jijia-2027/releases/tag/midterm-20261220)
 
-2026-12-20 收到 `拾取车_中期考核_24版.zip`，已解压归档到 [`拾取车_24版/`](拾取车_24版/README.md)。
+2026-12-20 最终机械总包 `机械_中期考核.zip` 内含 `拾取车_中期考核_24版.zip`、结构说明 PDF、BOM；24 版模型已解压归档到 [`拾取车_24版/`](拾取车_24版/README.md)。
 
 - 只含拾取车，不含固定发射架；结构说明明确写“固定发射架本次未完成、不提交”。
-- 这是**机械组实际提交的模型文件（24 版）**，以本目录与原始 zip 为准；不覆盖 `01_机械/01_兑矿车/` 的工作区源文件。
-- 仍缺：`README_提交说明.md`、工程图（SLDDRW / PDF）、官网回执、最终提交 zip。
+- 这是**机械组实际提交的最终模型文件**，以本目录与最终总包为准；不覆盖 `01_机械/01_兑矿车/` 的工作区源文件。
+- 仍缺：官网回执；工程图（如官网要求）；`README_提交说明.md` 为队内建议，不是官方硬性要求。
 - 结构说明中的遗留项：双机械臂同步释放时间差需电控联调验证；两臂不能同时回零（会干涉）；线束固定 / 过线空间待确认。

@@ -196,4 +196,4 @@
 - 文档中引用的 `out/` 目录（`validate_annotated.png`、`task3_demo.mp4`、`task4_demo.mp4`、`demo_frames` 等）未随仓库提供。
 - 任务 1 / 2 的代码写在 Word 文档内（不是独立 `.py` 文件）；Word 格式本身没问题；如提交平台要求可运行源码，再从文档中抽出 `task1.py` / `cam.py`。
 - `vision_cpp/docs/技术文档_题3题4.md` 的旧复现步骤仍写 `08_机甲杯_算法组` / `bootstrap_sim.sh` / `run_sim.sh`；实际环境与构建方式见 [`vision_cpp/README.md`](vision_cpp/README.md) 和 [`仿真环境.md`](仿真环境.md)（`tianze-dev/robomini_sim`）。
-- 提交层仍缺：最终提交 zip、官网回执；`README_提交说明.md` 是队内整理建议，不是官方硬性要求。如需把文档中引用的 `out/` 证据一起提交，请按文档重新生成 / 补充（本次整理未包含这些输出）。
+- 提交层：最终总包 `vision_midterm_20261220.zip` 已上传 Release；仍缺官网回执。`README_提交说明.md` 是队内整理建议，不是官方硬性要求。如需把文档中引用的 `out/` 证据一起提交，请按文档重新生成 / 补充（本次整理未包含这些输出）。
