@@ -1,0 +1,10 @@
+build/
+install/
+log/
+out/
+__pycache__/
+*.o
+*.so
+*.mp4
+*.jpg
+*.png
