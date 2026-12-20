@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" font-family="Microsoft YaHei, 微软雅黑, sans-serif">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#a0aec0" stroke-width="1.1"/>
+    </pattern>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#2d3748"/>
+    </marker>
+    <marker id="ar2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse">
+      <path d="M0,0 L6,3 L0,6 z" fill="#2d3748"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="680" fill="#ffffff"/>
+  <line x1="452" y1="24" x2="452" y2="650" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ================= A 底座 ================= -->
+  <text x="36" y="34" font-size="17" font-weight="bold" fill="#1a365d">A 底座：电机 → 联轴器 → 转轴 → 双轴承 → 转台</text>
+  <line x1="40" y1="610" x2="420" y2="610" stroke="#a0aec0" stroke-width="2" stroke-dasharray="9 6"/>
+
+  <!-- mast -->
+  <rect x="220" y="240" width="30" height="60" fill="#cbd5e0" stroke="#4a5568" stroke-width="2"/>
+  <!-- turntable plate -->
+  <rect x="170" y="300" width="130" height="16" fill="url(#hatch)" stroke="#4a5568" stroke-width="2"/>
+  <!-- clamp hub -->
+  <rect x="214" y="316" width="42" height="26" fill="#a0aec0" stroke="#4a5568" stroke-width="2"/>
+  <!-- housing -->
+  <rect x="192" y="342" width="86" height="113" fill="url(#hatch)" stroke="#4a5568" stroke-width="2"/>
+  <rect x="214" y="348" width="42" height="101" fill="#ffffff" stroke="none"/>
+
+  <!-- bearings -->
+  <g stroke="#4a5568">
+    <rect x="212" y="352" width="46" height="14" fill="#cbd5e0" stroke-width="1.8"/>
+    <rect x="227" y="352" width="16" height="14" fill="#ffffff" stroke-width="1.2"/>
+    <circle cx="221" cy="359" r="2.6" fill="#718096" stroke="none"/>
+    <circle cx="249" cy="359" r="2.6" fill="#718096" stroke="none"/>
+    <rect x="212" y="428" width="46" height="14" fill="#cbd5e0" stroke-width="1.8"/>
+    <rect x="227" y="428" width="16" height="14" fill="#ffffff" stroke-width="1.2"/>
+    <circle cx="221" cy="435" r="2.6" fill="#718096" stroke="none"/>
+    <circle cx="249" cy="435" r="2.6" fill="#718096" stroke="none"/>
+  </g>
+
+  <!-- spacing -->
+  <line x1="182" y1="359" x2="182" y2="435" stroke="#4a5568" stroke-width="1.4" marker-start="url(#ar2)" marker-end="url(#ar)"/>
+  <text x="176" y="401" font-size="13" fill="#2d3748" text-anchor="end" font-weight="bold">50</text>
+
+  <!-- shaft -->
+  <rect x="229" y="300" width="18" height="178" fill="#a0aec0" stroke="#4a5568" stroke-width="1.8"/>
+
+  <!-- coupling -->
+  <rect x="222" y="478" width="14" height="22" fill="#f6ad55" stroke="#4a5568" stroke-width="1.8"/>
+  <rect x="240" y="478" width="14" height="22" fill="#f6ad55" stroke="#4a5568" stroke-width="1.8"/>
+  <rect x="236" y="481" width="4" height="16" fill="#dd6b20" stroke="#4a5568" stroke-width="0.8"/>
+
+  <!-- motor flange + body -->
+  <rect x="182" y="500" width="112" height="12" fill="url(#hatch)" stroke="#4a5568" stroke-width="2"/>
+  <rect x="192" y="512" width="92" height="88" rx="4" fill="#edf2f7" stroke="#4a5568" stroke-width="2"/>
+  <text x="238" y="562" font-size="14" text-anchor="middle" fill="#4a5568">电机</text>
+
+  <!-- rotation arrow -->
+  <path d="M 302 302 A 36 36 0 0 1 276 268" fill="none" stroke="#2b6cb0" stroke-width="2.5" marker-end="url(#ar)"/>
+  <text x="310" y="262" font-size="12" fill="#2b6cb0">回转</text>
+
+  <!-- A callouts -->
+  <g font-size="13" fill="#1a202c">
+    <circle cx="320" cy="560" r="11" fill="#2b6cb0"/><text x="320" y="565" fill="#fff" text-anchor="middle" font-size="12">1</text>
+    <line x1="309" y1="560" x2="286" y2="560" stroke="#718096" stroke-width="1.2"/>
+    <text x="336" y="565">GA36T-555</text>
+
+    <circle cx="320" cy="506" r="11" fill="#2b6cb0"/><text x="320" y="511" fill="#fff" text-anchor="middle" font-size="12">2</text>
+    <line x1="309" y1="506" x2="296" y2="506" stroke="#718096" stroke-width="1.2"/>
+    <text x="336" y="511">法兰 4×M3</text>
+
+    <circle cx="320" cy="488" r="11" fill="#2b6cb0"/><text x="320" y="493" fill="#fff" text-anchor="middle" font-size="12">3</text>
+    <line x1="309" y1="488" x2="256" y2="488" stroke="#718096" stroke-width="1.2"/>
+    <text x="336" y="493">联轴器 8×8</text>
+
+    <circle cx="100" cy="359" r="11" fill="#2b6cb0"/><text x="100" y="364" fill="#fff" text-anchor="middle" font-size="12">4</text>
+    <line x1="111" y1="359" x2="210" y2="359" stroke="#718096" stroke-width="1.2"/>
+    <text x="56" y="338" font-size="13">608ZZ ×2</text>
+
+    <circle cx="100" cy="470" r="11" fill="#2b6cb0"/><text x="100" y="475" fill="#fff" text-anchor="middle" font-size="12">5</text>
+    <line x1="111" y1="470" x2="227" y2="470" stroke="#718096" stroke-width="1.2"/>
+    <text x="56" y="452" font-size="13">转轴 8 mm</text>
+
+    <circle cx="100" cy="308" r="11" fill="#2b6cb0"/><text x="100" y="313" fill="#fff" text-anchor="middle" font-size="12">6</text>
+    <line x1="111" y1="308" x2="168" y2="308" stroke="#718096" stroke-width="1.2"/>
+    <text x="56" y="290" font-size="13">转台盘</text>
+
+    <circle cx="100" cy="400" r="11" fill="#2b6cb0"/><text x="100" y="405" fill="#fff" text-anchor="middle" font-size="12">7</text>
+    <line x1="111" y1="400" x2="190" y2="400" stroke="#718096" stroke-width="1.2"/>
+    <text x="56" y="424" font-size="13">轴承座</text>
+  </g>
+
+  <!-- ================= B 关节 ================= -->
+  <text x="486" y="34" font-size="17" font-weight="bold" fill="#1a365d">B 关节：舵机 → 舵盘 → 摆臂座 → 轴 → 对侧轴承</text>
+
+  <!-- U bracket: two plates + bottom bridge -->
+  <rect x="560" y="290" width="18" height="150" fill="url(#hatch)" stroke="#4a5568" stroke-width="2"/>
+  <rect x="790" y="290" width="18" height="150" fill="url(#hatch)" stroke="#4a5568" stroke-width="2"/>
+  <rect x="560" y="440" width="248" height="16" fill="url(#hatch)" stroke="#4a5568" stroke-width="2"/>
+  <rect x="578" y="290" width="212" height="150" fill="#ffffff" stroke="none"/>
+  <!-- restore plate edges -->
+  <rect x="560" y="290" width="18" height="150" fill="url(#hatch)" stroke="#4a5568" stroke-width="2"/>
+  <rect x="790" y="290" width="18" height="150" fill="url(#hatch)" stroke="#4a5568" stroke-width="2"/>
+
+  <!-- moving link cross-section (up) -->
+  <rect x="596" y="250" width="42" height="100" fill="#bee3f8" stroke="#2b6cb0" stroke-width="2"/>
+  <!-- clamp hub -->
+  <rect x="580" y="326" width="72" height="46" fill="#a0aec0" stroke="#4a5568" stroke-width="2"/>
+
+  <!-- servo + horn -->
+  <rect x="492" y="334" width="66" height="32" rx="3" fill="#fefcbf" stroke="#b7791f" stroke-width="2"/>
+  <text x="525" y="355" font-size="13" text-anchor="middle" fill="#744210">舵机</text>
+  <rect x="558" y="342" width="24" height="14" fill="#fbd38d" stroke="#b7791f" stroke-width="1.8"/>
+
+  <!-- shaft -->
+  <rect x="566" y="342" width="234" height="14" fill="#a0aec0" stroke="#4a5568" stroke-width="1.8"/>
+
+  <!-- bearing in right plate -->
+  <rect x="784" y="336" width="30" height="26" fill="#cbd5e0" stroke="#4a5568" stroke-width="1.8"/>
+  <rect x="791" y="342" width="16" height="14" fill="#ffffff" stroke="#4a5568" stroke-width="1.2"/>
+
+  <!-- screws horn->hub -->
+  <circle cx="600" cy="334" r="3.2" fill="#e53e3e"/>
+  <circle cx="600" cy="364" r="3.2" fill="#e53e3e"/>
+
+  <!-- B callouts -->
+  <g font-size="13" fill="#1a202c">
+    <circle cx="490" cy="314" r="11" fill="#2b6cb0"/><text x="490" y="319" fill="#fff" text-anchor="middle" font-size="12">1</text>
+    <line x1="501" y1="314" x2="516" y2="334" stroke="#718096" stroke-width="1.2"/>
+
+    <circle cx="486" cy="392" r="11" fill="#2b6cb0"/><text x="486" y="397" fill="#fff" text-anchor="middle" font-size="12">2</text>
+    <line x1="497" y1="392" x2="566" y2="356" stroke="#718096" stroke-width="1.2"/>
+
+    <circle cx="612" cy="478" r="11" fill="#2b6cb0"/><text x="612" y="483" fill="#fff" text-anchor="middle" font-size="12">3</text>
+    <line x1="612" y1="467" x2="608" y2="374" stroke="#718096" stroke-width="1.2"/>
+    <text x="628" y="483" font-size="12">4×M3 + 销</text>
+
+    <circle cx="662" cy="240" r="11" fill="#2b6cb0"/><text x="662" y="245" fill="#fff" text-anchor="middle" font-size="12">4</text>
+    <line x1="662" y1="251" x2="650" y2="336" stroke="#718096" stroke-width="1.2"/>
+
+    <circle cx="706" cy="318" r="11" fill="#2b6cb0"/><text x="706" y="323" fill="#fff" text-anchor="middle" font-size="12">5</text>
+    <line x1="706" y1="329" x2="706" y2="340" stroke="#718096" stroke-width="1.2"/>
+
+    <circle cx="844" cy="318" r="11" fill="#2b6cb0"/><text x="844" y="323" fill="#fff" text-anchor="middle" font-size="12">6</text>
+    <line x1="833" y1="318" x2="810" y2="340" stroke="#718096" stroke-width="1.2"/>
+
+    <circle cx="486" cy="470" r="11" fill="#2b6cb0"/><text x="486" y="475" fill="#fff" text-anchor="middle" font-size="12">7</text>
+    <line x1="497" y1="470" x2="562" y2="450" stroke="#718096" stroke-width="1.2"/>
+
+    <circle cx="700" cy="228" r="11" fill="#2b6cb0"/><text x="700" y="233" fill="#fff" text-anchor="middle" font-size="12">8</text>
+    <line x1="700" y1="239" x2="622" y2="272" stroke="#718096" stroke-width="1.2"/>
+  </g>
+
+  <text x="36" y="664" font-size="12" fill="#718096">斜线 = 剖切零件；编号对应下方零件表。关节只在对侧装 1 只轴承，舵机自身轴承就是另一端支撑。</text>
+</svg>
